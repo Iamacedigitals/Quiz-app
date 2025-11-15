@@ -1,0 +1,57 @@
+{
+    "computing": {
+        "100": {
+            "250384": {
+                "name": "David Chinonso Odii",
+                "level": 100,
+                "matric": 250384,
+                "department": "Compter Science"
+            },
+            "250385": {
+                "name": "Odutan Afolake",
+                "level": 100,
+                "matric": 250385,
+                "department": "Compter Science"
+            },
+            "251923": {
+                "name": "Yahare Trust",
+                "level": 100,
+                "matric": 251923,
+                "department": "Computer Science"
+            }
+        },
+        "200": {
+            "250384": {
+                "name": "Martins Badagry",
+                "level": 200,
+                "matric": 231184,
+                "department": "Compter Science"
+            },
+            "250385": {
+                "name": "Victor Shaba",
+                "level": 100,
+                "matric": 231185,
+                "department": "Compter Science"
+            },
+            "213045": {
+                "name": "Khadija Ladoja",
+                "level": 200,
+                "matric": 213045,
+                "department": "Computer Science"
+            }
+        },
+        "300": {},
+        "400": {},
+        "500": {}
+    },
+    "science": {
+        "200": {
+            "132425": {
+                "name": "Comfort Orisagbemi",
+                "level": 200,
+                "matric": 132425,
+                "department": "Mathematics"
+            }
+        }
+    }
+}
