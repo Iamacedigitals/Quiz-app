@@ -58,8 +58,4 @@ Level: {self.level}
             return True
         else:
             return False
-    def startTest():
-        test_query = input("Would you like to start the test: Y->Yes/N->No  ").lower()
-        if test_query == "y":
-            print("Test started")
-
+# class Lecturer

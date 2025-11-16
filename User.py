@@ -1,5 +1,6 @@
 import json 
 from Modules import *
+from test_question import *
 name = input("Enter Your full name to begin(first name, Last name): ")
 
 print(f"""
@@ -11,6 +12,7 @@ Try out a quiz session on phy101, try to intentionally get and miss some questio
 Lets first give it a try so that we can know what to improve on
 """)
 
+
 matric = int(input("Your matric to continue: "))
                         
 newStudent = Student(matric)
@@ -21,8 +23,12 @@ if newStudent.getData() == False:
         print("Profile Created")
         newStudent.getData()
         newStudent.parseData()
+        print(newStudent.getStudentInfo())
+        newTest = Test()
+        newTest.startTest()
 elif newStudent.getData() == True:
     newStudent.getData()
     newStudent.parseData()
     print(newStudent.getStudentInfo())
-# class Lecturer:d
+    newTest = Test()
+    newTest.startTest()

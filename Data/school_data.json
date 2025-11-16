@@ -1,0 +1,31 @@
+{
+    "science":{
+        "archeology":{},
+        "botany":{},
+        "biology":{},
+        "chemistry":{},
+        "mathematics":{},
+        "statistics":{},
+        "physics":{}
+    },
+    "arts":{
+        "cla":{},
+        "english":{},
+        "german":{},
+        "russian":{}
+    },
+    "law":{
+        "law":{}
+    },
+    "medical sciences":{
+        "physiology":{},
+        "medicine and surgery":{},
+        "nursing":{},
+        "biochemistry":{}
+    },
+    "economics":{},
+    "education":{},
+    "technology":{},
+    "computing":{},
+    "social sciences":{}
+}
