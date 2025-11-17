@@ -1,0 +1,16 @@
+{
+    "computing": {
+            "113045": {
+                "name": "Khadija Ladoja",
+                "role": "Course Advisor",
+                "matric": 113045,
+                "department": "Computer Science"
+        },
+            "113046": {
+                "name": "Aderonke Sapere",
+                "role": "Senior Lecturer",
+                "matric": 113046,
+                "department": "Computer Science"
+        }
+    }
+}

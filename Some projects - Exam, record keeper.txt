@@ -1,0 +1,80 @@
+Some projects - Exam, record keeper and analyzer for Estupendo treats
+
+Quiz Handler
+
+Admin side
+
+The projects is based on two fronts. both the admin side and the user side(Student or lecturer)
+The Admin side manages all of the data like the records, the faculty, the departments, students in each department and some validations like ensuring the user doesn't input a non-existent department. it would also have certain features like approving a creation of a new profile from the end user
+
+The Data is split into 4.
+
+The Scores data(Optional later on add in),
+The Scores data would only contain the students score per course code (it is immutable) - it can add a new numpy array to a list per student
+course code	course_unit	score	grade	grade-point	weighted(grade_point * course_unit)
+
+it has a final metric which is the CGPA = weighted / total course units
+
+
+The Student metrics data(normal thing plus the CGPA. should be used to update the school data on admin permission),
+ 
+The Lecturer data(Contains the questions and the answers, lectures matric, lecture courses, Updates the school data on admin permission),
+ 
+School data(Contains things like faculty, departments, levels, students data, student count,)
+ 
+The School data:
+Split in 3 categories: Student, Lecturer, General
+A temporary storage file for the supposed new created values, and the current ones
+
+in the storage system there should be a value tracking the number of student in each faculty, and the each department
+format like
+Faculty (Some dict with each item as a faculty)
+science (Some dict with each item a department)	- comp science(Some dict with each item a level, 100 -500), botany, zoology, physics, chemistry,
+100 level -						56,							25,	45,	 65, 	78
+200 level - ...
+
+perhaps i need to learn json so that i can try thing out.
+
+Pls data on the Admin side should be stored as a csv format for ease of handling. but we can handle it in code as json lets see
+
+it takes in an input if the user is a student or teacher, then
+...
+...
+...
+
+User Side
+
+For student:
+
+Each student has some metrics:
+
+Name ,
+Matric-no(Immutable),
+Department, GPA(Immutable),
+courses available to department(Create a dummy departmental database where such data is pulled from. it can be a csv which contains the ),
+Current level
+
+it has some prompts asking the students to input their names and matric number to login, checks the database for students,
+
+ 	if such a record doesn't exist, it would prompt the users to create a profile.
+ 	say login failed, student not in database
+ 	... Creating a profile -  Input name, Matric, Department[Purpose of department is to get the courses available], Current Level
+ 	saves the record for confirmation on the admin panel. [uses a simple csv to receive all new inputs, and adds them up into the current existing data 	base on 	the admin side]
+ 	profile created
+ 
+ 	if such record exists, it would display the students metrics[Pulls it from the admin side] - Name , Matric-no, Department, GPA, courses available to 	department
+ 	Asks the students if he wants:
+ 	Add a course
+ 	To take a test/exam, yes or no
+ 		if yes- then proceed to enter the course code,
+ 		then start test - Time (Determined by the lecturer), display start and end time,
+ 		input the options you think are the appropriate answers to "each" questions
+ 		submit if you are done. or review former questions (by inputting the question number)
+ 		give the option to skip(sets the question answer to none), and help keep track of unanswered and answered questions(Some dict whose values can be x or 			none. if the value is none then the question is unanswered).
+
+ 	Note that each question can be formatted to a dictionary, it would contain "question", "correct answer", "chosen answer", "mark earned"(if correct answer(for numerical inputs) / correct answer.lower == chosen answer)
+ 	else
+ 		continue.
+ 		test not written
+
+this time try and use Django and html and CSS, SQL(maybe or just us your normal python code for a test sha) so that it can be a full project and test it to make it a full blown app

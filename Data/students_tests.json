@@ -1,0 +1,70 @@
+{
+    "250385": {
+        "computer_science": {
+            "cos101": {
+                "chosen_answers": [
+                    "S",
+                    "B",
+                    "B"
+                ],
+                "correct_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "score": 2
+            }
+        }
+    },
+    "250384": {
+        "computer_science": {
+            "cos101": {
+                "chosen_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "correct_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "score": 3
+            }
+        }
+    },
+    "251230": {
+        "computer_science": {
+            "cos101": {
+                "chosen_answers": [
+                    "A",
+                    "S",
+                    "B"
+                ],
+                "correct_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "score": 2
+            }
+        }
+    },
+    "250342": {
+        "computer_science": {
+            "cos101": {
+                "chosen_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "correct_answers": [
+                    "A",
+                    "B",
+                    "B"
+                ],
+                "score": 3
+            }
+        }
+    }
+}

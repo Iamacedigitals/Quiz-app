@@ -18,6 +18,12 @@
                 "level": 100,
                 "matric": 251923,
                 "department": "Computer Science"
+            },
+            "250342": {
+                "name": "Tyler anthony",
+                "level": 100,
+                "matric": 250342,
+                "department": "Computer Science"
             }
         },
         "200": {
@@ -51,6 +57,16 @@
                 "level": 200,
                 "matric": 132425,
                 "department": "Mathematics"
+            }
+        }
+    },
+    "law": {
+        "100": {
+            "251230": {
+                "name": "Bola",
+                "level": 100,
+                "matric": 251230,
+                "department": "Law"
             }
         }
     }
