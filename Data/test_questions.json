@@ -1,23 +1,27 @@
 {
-    "computer_science" : {
-        "cos101" : {
-            "questions": ["RAM means Random Accessory memory", "Herman Hollerith Created the Tabulating Machine", "1+1 = 10"],
+    "computer science": {
+        "cos101": {
+            "questions": [
+                "RAM means Random Accessory memory",
+                "Herman Hollerith Created the Tabulating Machine",
+                "1+1 = 10"
+            ],
             "display_options": {
-                "0":{
+                "0": {
                     "A": "False",
                     "B": "True",
                     "C": "Cetainly True",
                     "D": "Possibly False",
                     "S": "Skip"
-                }, 
-                "1":{
+                },
+                "1": {
                     "A": "False",
                     "B": "True",
                     "C": "Cetainly True",
                     "D": "Possibly False",
                     "S": "Skip"
-                }, 
-                "2":{
+                },
+                "2": {
                     "A": "False",
                     "B": "True",
                     "C": "Cetainly True",
@@ -25,8 +29,21 @@
                     "S": "Skip"
                 }
             },
-            "correct_answers": ["A", "B", "B"],
+            "correct_answers": [
+                "A",
+                "B",
+                "B"
+            ],
             "chosen_answers": []
+        },
+        "cos103": {
+            "questions": [
+                "Oya nah",
+                "Oshey"
+            ],
+            "display_options": null,
+            "correct_answers": [],
+            "chosen_ansewrs": []
         }
     }
 }

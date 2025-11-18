@@ -1,6 +1,8 @@
 import json 
 from Modules import *
 from test_question import *
+
+
 name = input("Enter Your Custom Username, You will be referred to this in the entire prgoram: ")
 global newTest
 newTest = Test()
@@ -32,15 +34,14 @@ if query == "s": # Checks / Validates if the User is a Student or a lecturer
             print(newStudent.getStudentInfo())
             while test_status == True:
                 query = input(f"""
-    Now lets get started {name}, 
-    Would you like to perform the various tasks: 
-    Start Test [S]:
-    Check results[R]:
-    Check Upcoming tests[U] : [To be edtitted after the lecturers have been added]
-    Exit Window[E]: >> 
+Now lets get started {name}, 
+Would you like to perform the various tasks: 
+Start Test [S]:
+Check results[R]:
+Check Upcoming tests[U] : [To be edtitted after the lecturers have been added]
+Exit Window[E]:
 
-
-    """).upper()
+Your Input: __ """).upper()
                 if query =="S":
                     newTest.startTest()
                     newTest.checkOptions()
@@ -85,6 +86,7 @@ Type yes to continue and no to quit
 >> 
 """).lower()
          if query == "yes" or query == "y":
-              print("Start Setting Questions!!")
+              print("Lets get you Started.... ")
+              newLecturer.setTest()
     elif newLecturer.checkData() == False:
         print("Sir with all due respect, You are a student")

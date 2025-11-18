@@ -1,6 +1,5 @@
 import json
 import numpy as np
-from Modules import Student as User
 
 with open("Data/test_questions.json", "r") as f:
     questions = json.load(f)
@@ -96,7 +95,6 @@ class Test:
             }
             json.dump(data, f2, indent=4)
     def checkScore(self, someClass):
-        checkStudent = User(self.matric)
         someClass.getData()
         someClass.parseData() 
         print(f"""
@@ -107,3 +105,4 @@ Department: {someClass.department}
 Your Score is {self.score}
 """)
         return self.score
+    
